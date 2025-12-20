@@ -18,6 +18,6 @@ This is an educational PCB project created primarily for learning and experiment
 
 ## Schematics (PDF)
 
-- [Flight Controller](docs/FC.pdf)
-- [Power Board](docs/PB.pdf)
+- [Flight Controller](docs/Fc.pdf)
+- [Power Board](docs/Pb.pdf)
 
